@@ -292,7 +292,7 @@
             <p>We do <strong>not</strong> collect email addresses, phone numbers, postal addresses, photos, contacts, microphone or camera data, or precise (GPS) location. The app does not request the location permission. There is no sign-up, no password, no chat or messaging between players, and no in-app purchases with real money. The Android Advertising ID is not collected: the advertising ID permission is removed from the app.</p>
 
             <h2>3. Information Stored Only on the Device</h2>
-            <p>Game progress (gold, costumes, quests, records, settings), homework a parent sets on the device, the child's learning history and reminder settings are saved <strong>on the device</strong> and are not backed up to us. Uninstalling the app or clearing its storage removes them.</p>
+            <p>Game progress (gold, costumes, quests, settings and the device's own copy of race records), homework a parent sets on the device, the child's learning history and reminder settings are saved <strong>on the device</strong> and are not backed up to us. Uninstalling the app or clearing its storage removes them.</p> Two exceptions are described below: best race times are also sent to the online leaderboard (section 4), and if a parent joins the child to a class, the learning data listed in section 5 is also sent to that class.
 
             <h2>4. Online Leaderboard (automatic)</h2>
             <p>The game has a wordless online leaderboard (all-time and weekly) that shows the fastest race times of players around the world and in the player's own country. There are no names, no text and no way to contact other players. Records are uploaded <strong>automatically</strong> when the leaderboard is opened or a record is broken; there is currently no setting to turn this off.</p>
@@ -311,7 +311,7 @@
                 <li><strong>When a child joins a class</strong>, the parent types the child's first name or a nickname (1 to 24 characters). The class then receives: that name, per day the number of answers, correct answers, time spent, races and wins for each operation (last 14 days), lifetime answer totals and highest level, homework progress, which kinds of questions went wrong and the questions missed most, total races and wins, and, if the teacher set a homework reward, the order in which the child received it.</li>
                 <li><strong>Who can see it:</strong> only the child's own device and the class's teacher. The name never appears in the game or on the leaderboard.</li>
                 <li><strong>Teachers:</strong> a teacher has no account, only an anonymous ID. We store the class name the teacher types (up to 40 characters; it may contain a school or personal name), the join code and the homework settings (operation, level, goal, optional due date and gold/costume rewards). Students in the class can see the homework, not the class name.</li>
-                <li><strong>How long it is kept:</strong> until it is deleted. "Leave class" deletes the child's data from the class; a teacher can remove a student or delete the whole class. If a teacher loses the device, they can no longer reach the class from the app; please contact us to delete it.</li>
+                <li><strong>How long it is kept:</strong> until it is deleted; class data is not deleted automatically after a period of time. "Leave class" in the adult area deletes the child's name and learning data from the class, and a teacher who removes a student deletes the same. If the child received a homework reward, a small reward record (the class system's anonymous ID, the reward and its order, no name) stays until the teacher deletes the whole class or we delete it on request. Deleting a class deletes everything in it. "Delete data on this device" in the adult area resets the learning record on the device; if the child is in a class, the reset (empty) progress is also sent to the class, while the name and class membership stay until "Leave class". If a teacher loses the device, they can no longer reach the class from the app; please contact us to delete it.</li>
             </ul>
 
             <h2>6. Anonymous Usage Analytics</h2>
@@ -321,7 +321,7 @@
                 <li>No user ID or user property is set, and no name is ever sent to analytics.</li>
                 <li>Collection of the Advertising ID and the Android ID by analytics is turned off.</li>
                 <li>Analytics data is not used for advertising: ad storage, ad user data and ad personalization consent are set to denied.</li>
-                <li>Analytics data is kept for the retention period set in our Google Analytics settings.</li>
+                <li>Google Analytics keeps user-level and event-level data for at most 14 months (its retention setting allows 2 or 14 months) and then deletes it automatically; aggregated reports that do not identify a user or device may be kept longer.</li>
             </ul>
 
             <h2>7. Advertising and the Families Policy</h2>
@@ -331,13 +331,13 @@
                 <li>ad content is limited to the maximum rating <strong>G</strong> (general audiences);</li>
                 <li>the Advertising ID permission is removed, so the advertising ID is not sent.</li>
             </ul>
-            <p>According to Google, the AdMob SDK still collects and shares limited data: the IP address (for approximate location, security and fraud prevention), ad interactions, diagnostic information and an app set ID. See <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">AdMob's data disclosure</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>.</p>
+            <p>According to Google, the AdMob SDK still collects and shares limited data: the IP address (for approximate location, security and fraud prevention), ad interactions, diagnostic information (such as crash logs and app performance) and an app set ID. See <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">AdMob's data disclosure</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>.</p>
 
             <h2>8. Reminders and Sharing</h2>
             <p>Reminders (for example "You have new homework") are <strong>local notifications</strong> scheduled on the device. They are off by default and can only be turned on by a parent in the adult area; they contain no names or class information, and nothing is sent to a server. A teacher or parent can share a class code as plain text through the phone's own share menu; this happens only when they choose to.</p>
 
             <h2>9. Where Data Is Stored and Who Processes It</h2>
-            <p>We do not sell personal data, and we do not use it for anything other than running the game. Leaderboard and class records are stored in <strong>Google Cloud Firestore in the EU multi-region (eur3)</strong>. All data is encrypted in transit. The following third parties process data for us:</p>
+            <p>We do not sell personal data. We use data only to run the game (leaderboard and class system), to understand and improve the game with anonymous analytics (section 6) and to show child-directed rewarded ads (section 7). Leaderboard and class records are stored in <strong>Google Cloud Firestore in the EU multi-region (eur3)</strong>. All data is encrypted in transit. The following third parties process data for us:</p>
             <table>
                 <thead>
                     <tr><th>Service</th><th>Used for</th><th>Privacy information</th></tr>
@@ -351,14 +351,14 @@
             <p>Google may process data from Firebase Authentication, Analytics and AdMob outside the EU, including in the United States, under its own safeguards.</p>
 
             <h2>10. Children's Privacy and Parents' Rights (COPPA / GDPR)</h2>
-            <p>The app is made for children. We do not ask children for personal information. The only personal information we may hold is the first name or nickname a <strong>parent</strong> types when joining a class (a nickname is fine), together with the learning data sent to that class's teacher. Teachers and parents act on the child's behalf; parents decide whether the child joins a class. The leaderboard uses only a random ID for the internal operation of the game.</p>
+            <p>The app is made for children. We do not ask children for personal information. The only information we hold that names a child is the first name or nickname a <strong>parent</strong> types when joining a class (a nickname is fine), together with the learning data sent to that class's teacher. A teacher's class name may contain a school or personal name (section 5). Everything else is tied only to random IDs: the anonymous Firebase IDs and, through Google Analytics and AdMob, an app-instance ID, an app set ID and the IP address (sections 6 and 7). Privacy laws can treat such IDs and IP addresses as personal data, and we handle them that way. Teachers and parents act on the child's behalf; parents decide whether the child joins a class. The leaderboard uses only a random ID for the internal operation of the game.</p>
             <p>A parent (or a teacher, for their own class) can ask us to see or delete data at any time:</p>
             <ul>
-                <li><strong>Class data:</strong> tap "Leave class" in the adult area, or ask the teacher to remove the child, or write to us.</li>
+                <li><strong>Class data:</strong> tap "Leave class" in the adult area, or ask the teacher to remove the child, or write to us. Homework reward records (no name) are deleted with the class or when you write to us.</li>
                 <li><strong>Leaderboard records:</strong> write to us. The app does not show the anonymous ID, so please tell us the device's country, the game modes and best times you remember and approximate dates of play; we will delete the records we can match. If we cannot identify them with certainty, we will tell you.</li>
                 <li><strong>Data on the device:</strong> clear the app's storage or uninstall the app.</li>
             </ul>
-            <p>We will answer deletion requests by email. There is no in-app button that deletes online data.</p>
+            <p>We will answer deletion requests by email. Apart from "Leave class" and the teacher's own class tools described above, there is no in-app button that deletes online data; leaderboard records and any other online data are deleted on request by email.</p>
 
             <h2>11. Intellectual Property &amp; AI Usage</h2>
             <p>All game materials were created by CopperHand Studio. Some assets were produced with the assistance of licensed AI tools, reviewed and finalized by the developer. CopperHand Studio asserts full ownership for in-game use.</p>
@@ -383,14 +383,14 @@
                     <tr><td>App interactions (anonymous gameplay events, ad interactions)</td><td>Collected and shared (AdMob)</td><td>Required</td><td>Analytics, advertising, fraud prevention</td></tr>
                     <tr><td>Other actions (race times, ghost runs, class learning statistics, homework progress)</td><td>Collected; race times are public on the leaderboard</td><td>Required</td><td>App functionality</td></tr>
                     <tr><td>Other user-generated content (teacher's class name and homework settings)</td><td>Collected</td><td>Optional</td><td>App functionality</td></tr>
-                    <tr><td>Diagnostics (AdMob)</td><td>Collected and shared (AdMob)</td><td>Required</td><td>Analytics, advertising, fraud prevention</td></tr>
+                    <tr><td>Diagnostics and crash logs (AdMob diagnostic information)</td><td>Collected and shared (AdMob)</td><td>Required</td><td>Analytics, advertising, fraud prevention</td></tr>
                     <tr><td>Device or other IDs (Firebase app-instance ID, AdMob app set ID; no Advertising ID, no Android ID)</td><td>Collected and shared (AdMob)</td><td>Required</td><td>Analytics, advertising, fraud prevention</td></tr>
                 </tbody>
             </table>
             <p>All data is encrypted in transit. You can request deletion by email (see section 10).</p>
 
             <h2>Kısa Türkçe özet</h2>
-            <p>Android sürümü: çevrimiçi sıralama otomatik ve herkese açıktır (anonim kimlik, ülke bayrağı, süre, kostüm, hayalet; isim yok). Sınıf sistemi yalnız veli çocuğu bir sınıfa katınca çalışır; velinin yazdığı ad ya da takma ad ve öğrenme verisi yalnız öğretmene gider. Firebase Analytics anonim kullanım olaylarını, AdMob ise çocuğa yönelik işaretli ödüllü reklamları sağlar. Hatırlatmalar yalnız cihazdadır. Veriler AB'de (Firestore eur3) tutulur ve silinene kadar saklanır. Silmek için "Sınıftan ayrıl"ı kullanın ya da aşağıdaki adrese yazın (sıralama kayıtları dahil).</p>
+            <p>Android sürümü: çevrimiçi sıralama otomatik ve herkese açıktır (anonim kimlik, ülke bayrağı, süre, kostüm, hayalet; isim yok). Sınıf sistemi yalnız veli çocuğu bir sınıfa katınca çalışır; velinin yazdığı ad ya da takma ad ve öğrenme verisi yalnız öğretmene gider. Firebase Analytics anonim kullanım olaylarını, AdMob ise çocuğa yönelik işaretli ödüllü reklamları sağlar; bu iki hizmetin verisini Google kendi sistemlerinde işler (AB dışında da olabilir) ve Analytics ayrıntılı veriyi en çok 14 ay tutar. Hatırlatmalar yalnız cihazdadır. Sıralama ve sınıf verileri AB'de (Firestore eur3) tutulur, kendiliğinden silinmez, silinene kadar saklanır. Silmek için "Sınıftan ayrıl"ı kullanın ya da aşağıdaki adrese yazın (sıralama kayıtları ve ödev ödülü kayıtları dahil).</p>
 
             <div class="contact-box">
                 <h2>Contact Us</h2>
