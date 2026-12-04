@@ -172,6 +172,10 @@
         .policy-content a { color: var(--accent); text-decoration: none; }
         .policy-content a:hover { text-decoration: underline; }
 
+        .policy-content table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; font-size: 0.82rem; }
+        .policy-content th, .policy-content td { text-align: left; padding: 0.6rem 0.7rem; border: 1px solid var(--border); color: var(--text-dim); vertical-align: top; }
+        .policy-content th { color: var(--text); background: var(--bg-card); }
+
         .contact-box {
             margin-top: 2.5rem;
             padding: 1.35rem 1.5rem;
@@ -235,32 +239,102 @@
         <div class="platform-badge">App Store · Premium Game</div>
 
         <div class="page-title-block">
-            <span style="text-transform: uppercase; letter-spacing: 0.2em; font-size: 0.7rem; color: var(--text-muted);">Penguin Math (Paid Version)</span>
+            <span style="text-transform: uppercase; letter-spacing: 0.2em; font-size: 0.7rem; color: var(--text-muted);">Penguin Math Race (Paid Version)</span>
             <h1>Privacy Policy</h1>
-            <span style="font-size: 0.8rem; color: var(--text-muted);">Last updated: March 2026</span>
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Last updated: 2026-12-04</span>
         </div>
 
         <div class="policy-content">
-            <p>Copperhand Studio ("we", "us", or "our") is committed to protecting your privacy. This Privacy Policy applies to our premium mobile applications distributed via the Apple App Store.</p>
+            <p>CopperHand Studio ("we", "us", or "our"), an independent studio located in Türkiye, develops <strong>Penguin Math Race</strong>. This page describes the iOS version distributed through the Apple App Store. The Android version works differently (it has ads and analytics); see the <a href="privacy-play.html">Google Play privacy policy</a>.</p>
 
-            <h2>1. No Data Collection</h2>
-            <p>Our app is designed with privacy as a priority. <strong>We do not collect, store, or share any personal information, usage data, or device identifiers.</strong> There are no analytics tools (like Firebase) or tracking SDKs integrated into the app.</p>
+            <h2>1. Overview</h2>
+            <p>Penguin Math Race is a math racing game in the App Store Kids category, designed for children aged 6 to 8. On iOS the game is a one-time paid app. We try to collect as little data as possible and we design the app to follow children's privacy laws (COPPA in the United States, the GDPR including its rules for children in the EU, and Türkiye's KVKK) and Apple's Kids category guidelines.</p>
+            <ul>
+                <li><strong>No ads, no analytics, no tracking.</strong> The iOS app contains no advertising SDK and no third-party analytics SDK. It does not use the advertising identifier (IDFA) and does not ask for tracking permission.</li>
+                <li><strong>Online leaderboard</strong> (automatic, public, no names): a random anonymous ID, a country code, race times, the costume worn and a "ghost" replay of the race.</li>
+                <li><strong>Class system</strong> (only if a parent joins a class, or a teacher creates one): the child's first name or nickname typed by the parent, learning statistics and homework progress, shared only with that class's teacher.</li>
+                <li><strong>Reminders</strong> are local notifications set on the device; nothing is sent anywhere.</li>
+            </ul>
 
-            <h2>2. No Advertisements or Pop-ups</h2>
-            <p>The app provides a distraction-free experience. There are no third-party advertisements, no pop-up banners, and no tracking for marketing purposes.</p>
+            <h2>2. Information We Do Not Collect</h2>
+            <p>We do <strong>not</strong> collect email addresses, phone numbers, postal addresses, photos, contacts, microphone or camera data, or location from location services. There is no sign-up, no password, no chat or messaging between players, no external links and no in-app purchases.</p>
 
-            <h2>3. No In-App Purchases</h2>
-            <p>The app is a one-time purchase (Paid App). There are no additional in-app purchases (IAP) or hidden costs inside the application.</p>
+            <h2>3. Information Stored Only on the Device</h2>
+            <p>Game progress (gold, costumes, quests, records, settings), homework a parent sets on the device, the child's learning history and reminder settings are saved <strong>on the device</strong> and are not backed up to us. Deleting the app removes them.</p>
 
-            <h2>4. Children's Privacy (Made for Kids)</h2>
-            <p>Our app strictly complies with the Children's Online Privacy Protection Act (COPPA) and Apple's "Made for Kids" guidelines. Since we do not collect any data, there is no risk of collecting personal information from children. The app does not contain any external links, social media integration, or third-party advertisements.</p>
+            <h2>4. Online Leaderboard (automatic)</h2>
+            <p>The game has a wordless online leaderboard (all-time and weekly) that shows the fastest race times of players around the world and in the player's own country. There are no names, no text and no way to contact other players. Records are uploaded <strong>automatically</strong> when the leaderboard is opened or a record is broken; there is currently no setting to turn this off.</p>
+            <ul>
+                <li><strong>Anonymous ID:</strong> the app signs in with <a href="https://firebase.google.com/docs/auth" rel="noopener">Firebase Anonymous Authentication</a>, which creates a random user ID. It asks for no name, email or password, and it is not the IDFA.</li>
+                <li><strong>What is stored:</strong> for each game mode, the best race time, the costume worn, the split times of that race (used to replay it as a "ghost"), a two-letter country code, the random ID and the time of the update. Weekly records store the same without the ghost. A small server-clock document per ID is used to check weekly rewards.</li>
+                <li><strong>Country code:</strong> taken from the device's language/region setting, not from location services or the IP address. It is shown publicly as a flag.</li>
+                <li><strong>Who can see it:</strong> anyone playing the game can see the top times, flags, costumes and ghost runs. Nothing on the leaderboard shows a name.</li>
+                <li><strong>How long it is kept:</strong> until it is deleted on request (see section 8). Records are not deleted automatically.</li>
+            </ul>
+            <p>The game works without an internet connection; then the leaderboard shows only the player's own best times from the device.</p>
 
-            <h2>5. App Store Services</h2>
-            <p>While we do not collect data, the Apple App Store may collect information related to your purchase and app installation as part of their standard service. Please refer to <a href="https://www.apple.com/legal/privacy/" target="_blank" style="color:var(--accent);">Apple's Privacy Policy</a> for more details.</p>
+            <h2>5. Class System (optional)</h2>
+            <p>Teachers can create a class and parents can join their child to it. Both happen in the adult area, which is protected by a parental gate. The class system signs in with a <strong>separate</strong> anonymous ID that is not linked to the leaderboard ID.</p>
+            <ul>
+                <li><strong>When a child joins a class</strong>, the parent types the child's first name or a nickname (1 to 24 characters). The class then receives: that name, per day the number of answers, correct answers, time spent, races and wins for each operation (last 14 days), lifetime answer totals and highest level, homework progress, which kinds of questions went wrong and the questions missed most, total races and wins, and, if the teacher set a homework reward, the order in which the child received it.</li>
+                <li><strong>Who can see it:</strong> only the child's own device and the class's teacher. The name never appears in the game or on the leaderboard.</li>
+                <li><strong>Teachers:</strong> a teacher has no account, only an anonymous ID. We store the class name the teacher types (up to 40 characters; it may contain a school or personal name), the join code and the homework settings (operation, level, goal, optional due date and gold/costume rewards). Students in the class can see the homework, not the class name.</li>
+                <li><strong>How long it is kept:</strong> until it is deleted. "Leave class" deletes the child's data from the class; a teacher can remove a student or delete the whole class. If a teacher loses the device, they can no longer reach the class from the app; please contact us to delete it.</li>
+            </ul>
 
-            <h2>6. Contact Us</h2>
+            <h2>6. Reminders and Sharing</h2>
+            <p>Reminders (for example "You have new homework") are <strong>local notifications</strong> scheduled on the device. They are off by default and can only be turned on by a parent in the adult area; they contain no names or class information, and nothing is sent to a server. A teacher or parent can share a class code as plain text through the iOS share sheet; this happens only when they choose to, in the adult area.</p>
+
+            <h2>7. Where Data Is Stored and Who Processes It</h2>
+            <p>We do not sell personal data, do not share it with advertisers or data brokers, and do not use it to track you. Leaderboard and class records are stored in <strong>Google Cloud Firestore in the EU multi-region (eur3)</strong>. All data is encrypted in transit. The only service provider that processes this data for us is Google (Firebase):</p>
+            <table>
+                <thead>
+                    <tr><th>Service</th><th>Used for</th><th>Privacy information</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Firebase Authentication and Cloud Firestore (Google)</td><td>Anonymous sign-in, leaderboard, class system</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy</a>, <a href="https://firebase.google.com/docs/ios/app-store-data-collection" rel="noopener">Firebase App Store data disclosure</a></td></tr>
+                    <tr><td>Apple App Store</td><td>Purchase and installation of the app</td><td><a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a></td></tr>
+                </tbody>
+            </table>
+            <p>Like any internet service, Firebase receives technical information with each request: the IP address (Firebase Authentication uses it to prevent abuse) and a "user agent" with the Firebase SDK version, iOS version and device model, which is not linked to the user. Google may process Firebase Authentication data outside the EU, including in the United States, under its own safeguards.</p>
+
+            <h2>8. Children's Privacy and Parents' Rights (COPPA / GDPR)</h2>
+            <p>The app is made for children. We do not ask children for personal information, and no personal or device information is sent to advertisers or analytics providers. The only personal information we may hold is the first name or nickname a <strong>parent</strong> types when joining a class (a nickname is fine), together with the learning data sent to that class's teacher. Parents decide whether the child joins a class. The leaderboard uses only a random ID for the internal operation of the game.</p>
+            <p>A parent (or a teacher, for their own class) can ask us to see or delete data at any time:</p>
+            <ul>
+                <li><strong>Class data:</strong> tap "Leave class" in the adult area, or ask the teacher to remove the child, or write to us.</li>
+                <li><strong>Leaderboard records:</strong> write to us. The app does not show the anonymous ID, so please tell us the device's country, the game modes and best times you remember and approximate dates of play; we will delete the records we can match. If we cannot identify them with certainty, we will tell you.</li>
+                <li><strong>Data on the device:</strong> delete the app.</li>
+            </ul>
+            <p>We will answer deletion requests by email. There is no in-app button that deletes online data.</p>
+
+            <h2>9. Purchases</h2>
+            <p>The app is a one-time purchase. There are no in-app purchases; gold and costumes are earned by playing. Apple handles the purchase and may collect related information as part of its service.</p>
+
+            <h2>10. Changes to This Policy</h2>
+            <p>If we change how the app handles data, we will update this page and the "Last updated" date.</p>
+
+            <h2>11. App Privacy Summary (App Store)</h2>
+            <table>
+                <thead>
+                    <tr><th>Data</th><th>Linked to you?</th><th>Used to track you?</th><th>Purpose</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Name (child's first name or nickname, typed by a parent; class system only)</td><td>Yes</td><td>No</td><td>App functionality</td></tr>
+                    <tr><td>User ID (random anonymous Firebase IDs)</td><td>Yes</td><td>No</td><td>App functionality</td></tr>
+                    <tr><td>Gameplay content (race times, costume, ghost runs, homework progress)</td><td>Yes</td><td>No</td><td>App functionality</td></tr>
+                    <tr><td>Other usage data (class learning statistics)</td><td>Yes</td><td>No</td><td>App functionality</td></tr>
+                    <tr><td>Other user content (teacher's class name and homework settings)</td><td>Yes</td><td>No</td><td>App functionality</td></tr>
+                </tbody>
+            </table>
+            <p>No data is used to track you. No advertising, analytics, location, contacts, device advertising ID or purchase data is collected by the app.</p>
+
+            <h2>Kısa Türkçe özet</h2>
+            <p>iOS sürümünde reklam, analitik ve izleme yoktur. Çevrimiçi sıralama otomatik ve herkese açıktır (anonim kimlik, ülke bayrağı, süre, kostüm, hayalet; isim yok). Sınıf sistemi yalnız veli çocuğu bir sınıfa katınca çalışır; velinin yazdığı ad ya da takma ad ve öğrenme verisi yalnız öğretmene gider. Hatırlatmalar yalnız cihazdadır. Veriler AB'de (Firestore eur3) tutulur ve silinene kadar saklanır. Silmek için "Sınıftan ayrıl"ı kullanın ya da aşağıdaki adrese yazın (sıralama kayıtları dahil).</p>
+
+            <h2>12. Contact Us</h2>
             <div class="contact-box">
-                <p>If you have any questions regarding this policy or our app's privacy practices, please contact us at:</p>
+                <p>CopperHand Studio, Türkiye. For questions about your child's privacy or to request deletion, please write to:</p>
                 <p style="margin-top: 0.5rem;"><strong style="color:var(--accent);">info@copperhandstudio.com</strong></p>
             </div>
         </div>
